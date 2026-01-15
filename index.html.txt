@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>RM Bombas e Motores Elétricos | Zona Oeste RJ</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Manutenção de bombas e motores elétricos na Zona Oeste do Rio de Janeiro. Atendimento rápido para condomínios, empresas e residências.">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+        header {
+            background: #0b4da2;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+        header p {
+            font-size: 18px;
+            margin-top: 10px;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            background: #25d366;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-size: 18px;
+            border-radius: 5px;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        .servicos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .box {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .box h3 {
+            color: #0b4da2;
+        }
+        .destaque {
+            background: #0b4da2;
+            color: white;
+            text-align: center;
+        }
+        footer {
+            background: #002d62;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+        .telefone {
+            font-size: 22px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>RM Bombas e Motores Elétricos</h1>
+    <p>Manutenção especializada em bombas e motores elétricos</p>
+    <a class="btn" href="https://wa.me/5521986522695" target="_blank">
+        💬 Chamar no WhatsApp
+    </a>
+</header>
+
+<section>
+    <h2>🔧 Nossos Serviços</h2>
+    <div class="servicos">
+        <div class="box">
+            <h3>Manutenção de Bombas</h3>
+            <p>Conserto e manutenção preventiva e corretiva de bombas elétricas residenciais, comerciais e industriais.</p>
+        </div>
+        <div class="box">
+            <h3>Motores Elétricos</h3>
+            <p>Reparo e manutenção de motores monofásicos e trifásicos com diagnóstico técnico.</p>
+        </div>
+        <div class="box">
+            <h3>Atendimento a Condomínios</h3>
+            <p>Serviço rápido e confiável para sistemas de recalque, pressurização e caixas d’água.</p>
+        </div>
+        <div class="box">
+            <h3>Atendimento Emergencial</h3>
+            <p>Atendimento rápido na Zona Oeste do Rio de Janeiro.</p>
+        </div>
+    </div>
+</section>
+
+<section class="destaque">
+    <h2>📍 Atendemos a Zona Oeste do Rio de Janeiro</h2>
+    <p>Campo Grande • Bangu • Santa Cruz • Realengo • Paciência • Guaratiba</p>
+    <p class="telefone">📞 (21) 98652-2695</p>
+    <a class="btn" href="tel:+5521986522695">📞 Ligar Agora</a>
+</section>
+
+<footer>
+    <p>RM Bombas e Motores Elétricos © 2026</p>
+    <p>Manutenção de Bombas e Motores Elétricos – Zona Oeste RJ</p>
+</footer>
+
+</body>
+</html>
